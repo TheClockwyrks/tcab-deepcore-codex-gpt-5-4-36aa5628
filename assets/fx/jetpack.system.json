@@ -1,0 +1,72 @@
+{
+  "dimensions": 2,
+  "field": {
+    "width": 100,
+    "height": 100
+  },
+  "durationMs": 1200,
+  "fps": 30,
+  "loop": true,
+  "forces": {
+    "drag": 0.8,
+    "gravity": -40
+  },
+  "emitters": [
+    {
+      "name": "flame",
+      "shape": "edge",
+      "position": [
+        50,
+        60,
+        0
+      ],
+      "extent": {
+        "radius": 0,
+        "size": [
+          18,
+          0,
+          0
+        ]
+      },
+      "emission": {
+        "mode": "rate",
+        "rate": 24
+      },
+      "lifetimeMs": 420,
+      "speed": 40,
+      "speedSpread": 8,
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "coneAngle": 30,
+      "particle": {
+        "sizeCurve": {
+          "interp": "ease-out",
+          "from": 1.1,
+          "to": 0.2
+        },
+        "opacityCurve": {
+          "interp": "linear",
+          "from": 0.95,
+          "to": 0
+        },
+        "colorGradient": [
+          {
+            "color": "#ffd27a",
+            "at": 0
+          },
+          {
+            "color": "#ff8a3a",
+            "at": 0.4
+          },
+          {
+            "color": "#4b2414",
+            "at": 1
+          }
+        ]
+      }
+    }
+  ]
+}

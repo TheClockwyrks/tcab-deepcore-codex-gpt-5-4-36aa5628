@@ -13,3 +13,10 @@ playwright-report/
 
 # Logs.
 *.log
+
+# Local asset-authoring scratch.
+.generated/
+tmp/
+
+# Playwright raw recordings not part of the fixed proof contract.
+proof/page@*.webm

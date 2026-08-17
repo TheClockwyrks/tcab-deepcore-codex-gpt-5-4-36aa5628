@@ -1,0 +1,68 @@
+{
+  "dimensions": 2,
+  "field": {
+    "width": 100,
+    "height": 100
+  },
+  "durationMs": 1200,
+  "fps": 30,
+  "loop": true,
+  "forces": {
+    "drag": 0.8,
+    "gravity": -40
+  },
+  "emitters": [
+    {
+      "name": "chips",
+      "shape": "point",
+      "position": [
+        50,
+        50,
+        0
+      ],
+      "extent": {
+        "radius": 0,
+        "size": [
+          0,
+          0,
+          0
+        ]
+      },
+      "emission": {
+        "mode": "rate",
+        "rate": 30
+      },
+      "lifetimeMs": 380,
+      "speed": 26,
+      "speedSpread": 14,
+      "direction": [
+        1,
+        0.3,
+        0
+      ],
+      "coneAngle": 80,
+      "particle": {
+        "sizeCurve": {
+          "interp": "ease-out",
+          "from": 0.8,
+          "to": 0.2
+        },
+        "opacityCurve": {
+          "interp": "linear",
+          "from": 0.85,
+          "to": 0
+        },
+        "colorGradient": [
+          {
+            "color": "#d7c0a6",
+            "at": 0
+          },
+          {
+            "color": "#7e694f",
+            "at": 1
+          }
+        ]
+      }
+    }
+  ]
+}

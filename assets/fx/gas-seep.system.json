@@ -1,0 +1,68 @@
+{
+  "dimensions": 2,
+  "field": {
+    "width": 100,
+    "height": 100
+  },
+  "durationMs": 1200,
+  "fps": 30,
+  "loop": true,
+  "forces": {
+    "drag": 0.8,
+    "gravity": -40
+  },
+  "emitters": [
+    {
+      "name": "wisp",
+      "shape": "disc",
+      "position": [
+        50,
+        10,
+        0
+      ],
+      "extent": {
+        "radius": 4,
+        "size": [
+          0,
+          0,
+          0
+        ]
+      },
+      "emission": {
+        "mode": "rate",
+        "rate": 12
+      },
+      "lifetimeMs": 800,
+      "speed": 18,
+      "speedSpread": 6,
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "coneAngle": 35,
+      "particle": {
+        "sizeCurve": {
+          "interp": "ease-out",
+          "from": 0.6,
+          "to": 1.4
+        },
+        "opacityCurve": {
+          "interp": "ease-out",
+          "from": 0.55,
+          "to": 0
+        },
+        "colorGradient": [
+          {
+            "color": "#9ad24a",
+            "at": 0
+          },
+          {
+            "color": "#d5ff9c",
+            "at": 1
+          }
+        ]
+      }
+    }
+  ]
+}
